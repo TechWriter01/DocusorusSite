@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>The Clear Mind Blog</title>
+        <link>https://techwriter01.github.io/DocusorusSite/blog</link>
+        <description>The Clear Mind Blog</description>
+        <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[AI Safety Basics: What Every Builder and Writer Should Know]]></title>
+            <link>https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics</link>
+            <guid>https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A clear, practical introduction to AI safety—covering reliability, alignment, prompt injection, and human oversight.]]></description>
+            <content:encoded><![CDATA[<p>AI safety is often framed as a distant, sci-fi problem. In practice, it starts with something much closer to home: making sure the AI systems people use today are <strong>reliable, predictable, and safe when they fail</strong>.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-ai-safety-actually-means">What AI safety actually means<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#what-ai-safety-actually-means" class="hash-link" aria-label="Direct link to What AI safety actually means" title="Direct link to What AI safety actually means" translate="no">​</a></h2>
+<p>At its core, AI safety is the practice of designing, testing, and governing AI systems so they behave as intended and do not cause unintended harm—whether from a subtle factual error in a help doc or a security flaw in an automated workflow.</p>
+<p>It is helpful to think about safety across two horizons:</p>
+<ol>
+<li class=""><strong>Near-term safety (reliability and misuse):</strong> preventing hallucinations, data leaks, biased outputs, and prompt-injection attacks in tools people already use.</li>
+<li class=""><strong>Long-term safety (alignment and control):</strong> ensuring increasingly capable models pursue human goals faithfully rather than finding shortcuts that technically satisfy an instruction while breaking its intent.</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="four-core-concepts-to-know">Four core concepts to know<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#four-core-concepts-to-know" class="hash-link" aria-label="Direct link to Four core concepts to know" title="Direct link to Four core concepts to know" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-hallucinations-and-groundedness">1. Hallucinations and groundedness<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#1-hallucinations-and-groundedness" class="hash-link" aria-label="Direct link to 1. Hallucinations and groundedness" title="Direct link to 1. Hallucinations and groundedness" translate="no">​</a></h3>
+<p>Language models predict plausible text; they do not inherently verify truth. When a model invents a citation, API parameter, or policy rule, that is a hallucination.</p>
+<ul>
+<li class=""><strong>What helps:</strong> retrieval-augmented generation (RAG) grounded in verified docs, clear source citations, and instructing the model to say <em>"I don't know"</em> when evidence is missing.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-alignment">2. Alignment<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#2-alignment" class="hash-link" aria-label="Direct link to 2. Alignment" title="Direct link to 2. Alignment" translate="no">​</a></h3>
+<p>Alignment means a model's behavior matches what humans actually value and intend—not just what is easiest to optimize. Even simple instructions can go wrong if a system optimizes the wrong metric (for example, sounding confident instead of being accurate).</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-prompt-injection-and-data-boundaries">3. Prompt injection and data boundaries<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#3-prompt-injection-and-data-boundaries" class="hash-link" aria-label="Direct link to 3. Prompt injection and data boundaries" title="Direct link to 3. Prompt injection and data boundaries" translate="no">​</a></h3>
+<p>When an AI tool reads untrusted content—like a webpage, email, or user-submitted document—hidden instructions inside that text can trick the model into ignoring its original rules or leaking sensitive context.</p>
+<ul>
+<li class=""><strong>What helps:</strong> separating system instructions from untrusted data, restricting which tools a model can call automatically, and requiring confirmation before destructive actions.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-human-in-the-loop-oversight">4. Human-in-the-loop oversight<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#4-human-in-the-loop-oversight" class="hash-link" aria-label="Direct link to 4. Human-in-the-loop oversight" title="Direct link to 4. Human-in-the-loop oversight" translate="no">​</a></h3>
+<p>Automation works best when the risk of being wrong is low or easy to reverse. High-stakes actions—publishing customer-facing documentation, changing production configs, or sending external messages—still need a human checkpoint.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-simple-safety-checklist-before-shipping-ai-features">A simple safety checklist before shipping AI features<a href="https://techwriter01.github.io/DocusorusSite/blog/ai-safety-basics#a-simple-safety-checklist-before-shipping-ai-features" class="hash-link" aria-label="Direct link to A simple safety checklist before shipping AI features" title="Direct link to A simple safety checklist before shipping AI features" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Scope the task:</strong> give the model the minimum tools and data it needs.</li>
+<li class=""><strong>Test failure modes:</strong> try ambiguous, adversarial, and out-of-scope inputs—not just happy paths.</li>
+<li class=""><strong>Show uncertainty:</strong> design the UI so users can verify sources rather than blindly trusting a single answer.</li>
+<li class=""><strong>Keep a fallback:</strong> make it easy for a person to review, undo, or take over.</li>
+</ul>
+<p>Good AI safety is not about slowing innovation down. It is about building systems that earn trust because their limits are clear and their failures are manageable.</p>]]></content:encoded>
+            <category>Artificial intelligence</category>
+        </item>
+        <item>
+            <title><![CDATA[Write documentation for the question, not the feature]]></title>
+            <link>https://techwriter01.github.io/DocusorusSite/blog/write-for-the-question</link>
+            <guid>https://techwriter01.github.io/DocusorusSite/blog/write-for-the-question</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A reader-first way to structure technical documentation around the task someone needs to complete.]]></description>
+            <content:encoded><![CDATA[<p>When someone opens a guide, they usually have a question in mind: <em>How do I get this working?</em> or <em>What happens if I change this setting?</em> Documentation becomes easier to use when it starts from that question instead of the name of the feature.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="start-with-the-readers-task">Start with the reader's task<a href="https://techwriter01.github.io/DocusorusSite/blog/write-for-the-question#start-with-the-readers-task" class="hash-link" aria-label="Direct link to Start with the reader's task" title="Direct link to Start with the reader's task" translate="no">​</a></h2>
+<p>Before writing, describe what the reader is trying to accomplish in one sentence. That sentence is a useful test for everything that follows: does this section help them make progress, or is it background that belongs somewhere else?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="make-the-path-easy-to-scan">Make the path easy to scan<a href="https://techwriter01.github.io/DocusorusSite/blog/write-for-the-question#make-the-path-easy-to-scan" class="hash-link" aria-label="Direct link to Make the path easy to scan" title="Direct link to Make the path easy to scan" translate="no">​</a></h2>
+<p>For a task-oriented guide, a simple structure is often enough:</p>
+<ol>
+<li class=""><strong>Outcome:</strong> what the reader will have when they finish.</li>
+<li class=""><strong>Requirements:</strong> what they need before they begin.</li>
+<li class=""><strong>Steps:</strong> the actions, in the order they need to happen.</li>
+<li class=""><strong>Verification:</strong> how to tell it worked, and what to try if it did not.</li>
+</ol>
+<p>Use headings that describe the work rather than repeating product terminology. A reader scanning a page should be able to find the step they need without reading every paragraph.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="check-the-experience-not-just-the-prose">Check the experience, not just the prose<a href="https://techwriter01.github.io/DocusorusSite/blog/write-for-the-question#check-the-experience-not-just-the-prose" class="hash-link" aria-label="Direct link to Check the experience, not just the prose" title="Direct link to Check the experience, not just the prose" translate="no">​</a></h2>
+<p>Follow your own instructions in a clean environment. Notice where you have to guess, switch context, or already know an unstated detail. Those pauses are useful editing signals.</p>
+<p>Good documentation is not simply a description of a feature. It is a clear path from a reader's question to a useful result.</p>]]></content:encoded>
+            <category>Technical writing</category>
+        </item>
+        <item>
+            <title><![CDATA[AI can draft. Your judgment still does the work.]]></title>
+            <link>https://techwriter01.github.io/DocusorusSite/blog/working-with-ai-writing-tools</link>
+            <guid>https://techwriter01.github.io/DocusorusSite/blog/working-with-ai-writing-tools</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A practical way to use AI in a writing workflow without handing over accuracy, context, or accountability.]]></description>
+            <content:encoded><![CDATA[<p>AI tools can make a first draft feel effortless. The harder work is deciding what the draft needs to say, checking whether it is true, and making sure it helps the person who will use it.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="give-the-tool-a-bounded-task">Give the tool a bounded task<a href="https://techwriter01.github.io/DocusorusSite/blog/working-with-ai-writing-tools#give-the-tool-a-bounded-task" class="hash-link" aria-label="Direct link to Give the tool a bounded task" title="Direct link to Give the tool a bounded task" translate="no">​</a></h2>
+<p>Start with work that has a clear shape: suggest alternate headings, turn a rough outline into a draft, or flag sentences that may be hard to scan. A specific request gives you something concrete to review. “Improve this” is harder to evaluate than “suggest three shorter headings for these steps.”</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="treat-every-answer-as-a-draft">Treat every answer as a draft<a href="https://techwriter01.github.io/DocusorusSite/blog/working-with-ai-writing-tools#treat-every-answer-as-a-draft" class="hash-link" aria-label="Direct link to Treat every answer as a draft" title="Direct link to Treat every answer as a draft" translate="no">​</a></h2>
+<p>Generated text can sound certain while missing a condition, inventing a detail, or smoothing away an important distinction. Check claims against the source material, try any instructions yourself, and preserve the caveats a reader needs.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="keep-a-person-responsible-for-the-result">Keep a person responsible for the result<a href="https://techwriter01.github.io/DocusorusSite/blog/working-with-ai-writing-tools#keep-a-person-responsible-for-the-result" class="hash-link" aria-label="Direct link to Keep a person responsible for the result" title="Direct link to Keep a person responsible for the result" translate="no">​</a></h2>
+<p>AI can help with momentum, but it does not know the audience, the product constraints, or the consequences of a misleading sentence unless you bring that context to the work. The writer still decides what belongs, what is accurate, and what is ready to publish.</p>
+<p>Use the tool to make a task easier to start. Use your judgment to make the result worth trusting.</p>]]></content:encoded>
+            <category>Artificial intelligence</category>
+        </item>
+    </channel>
+</rss>

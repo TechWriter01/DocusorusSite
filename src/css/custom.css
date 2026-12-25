@@ -1,0 +1,158 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+:root {
+  --ifm-color-primary: #52783a;
+  --ifm-color-primary-dark: #496b33;
+  --ifm-color-primary-darker: #456530;
+  --ifm-color-primary-darkest: #395327;
+  --ifm-color-primary-light: #5b8541;
+  --ifm-color-primary-lighter: #608b45;
+  --ifm-color-primary-lightest: #719b57;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-navbar-background-color: #f7f7f2;
+  --ifm-navbar-shadow: 0 1px 0 #e3e5dc;
+  --ifm-footer-background-color: #f7f7f2;
+  --ifm-footer-color: #62685d;
+  --ifm-footer-link-color: #394a33;
+  --ifm-footer-title-color: #20231f;
+  --ifm-background-color: #f7f7f2;
+  --ifm-font-color-base: #20231f;
+  --ifm-navbar-link-color: #555d50;
+  --ifm-navbar-link-hover-color: #263b25;
+  --docusaurus-highlighted-code-line-bg: rgb(0 0 0 / 8%);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #a4ca65;
+  --ifm-color-primary-dark: #95bd51;
+  --ifm-color-primary-darker: #8db848;
+  --ifm-color-primary-darkest: #739c34;
+  --ifm-color-primary-light: #b3d379;
+  --ifm-color-primary-lighter: #bbd987;
+  --ifm-color-primary-lightest: #d3e6b0;
+  --ifm-navbar-background-color: #20231f;
+  --ifm-footer-background-color: #20231f;
+  --ifm-background-color: #20231f;
+  --ifm-font-color-base: #eff1e9;
+  --ifm-navbar-link-color: #d3d8cc;
+  --ifm-navbar-link-hover-color: #b3d379;
+  --docusaurus-highlighted-code-line-bg: rgb(255 255 255 / 12%);
+}
+
+.navbar {
+  min-height: 4.5rem;
+  box-shadow: var(--ifm-navbar-shadow);
+}
+
+.navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.navbar__logo {
+  display: flex;
+  width: 28px;
+  height: 28px;
+  margin-right: 0;
+  align-items: center;
+  justify-content: center;
+  transition: transform 200ms ease;
+}
+
+.navbar__brand:hover .navbar__logo {
+  transform: scale(1.06);
+}
+
+.navbar__title {
+  color: #263b25;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.navbar__link {
+  position: relative;
+  font-size: 0.94rem;
+  font-weight: 500;
+  transition: color 150ms ease;
+}
+
+.navbar__link--active {
+  color: #263b25;
+  font-weight: 650;
+}
+
+@media (min-width: 997px) {
+  .navbar__link--active::after {
+    position: absolute;
+    right: var(--ifm-navbar-item-padding-horizontal);
+    bottom: -0.25rem;
+    left: var(--ifm-navbar-item-padding-horizontal);
+    height: 2px;
+    border-radius: 2px;
+    background: #6f983c;
+    content: '';
+  }
+}
+
+.navbar__link:focus-visible,
+.footer__link-item:focus-visible,
+a:focus-visible {
+  border-radius: 3px;
+  outline: 2px solid #52783a;
+  outline-offset: 2px;
+}
+
+[data-theme='dark'] .navbar__title {
+  color: #eff1e9;
+}
+
+/* Give blog/tag pages a clearer visual hierarchy (H1 >= post H2) */
+.blog-tags-post-list-page main header > h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  letter-spacing: -0.025em;
+}
+
+.blog-tags-post-list-page main article {
+  margin-top: 2rem;
+}
+
+.blog-wrapper main article header > h2 {
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+/* Avoid flush top item inside the docs sidebar */
+.theme-doc-sidebar-menu.menu__list {
+  padding-top: 0.75rem;
+}
+
+.footer {
+  border-top: 1px solid #e3e5dc;
+  font-size: 0.88rem;
+}
+
+.footer__links {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.footer__copyright {
+  color: #62685d;
+  font-size: 0.82rem;
+}
+
+[data-theme='dark'] .footer {
+  border-top-color: #3d433a;
+}
