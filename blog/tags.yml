@@ -1,0 +1,9 @@
+technical-writing:
+  label: Technical writing
+  permalink: /technical-writing
+  description: Notes on technical writing and developer documentation.
+
+ai:
+  label: Artificial intelligence
+  permalink: /ai
+  description: Notes on AI tools, practice, and impact.

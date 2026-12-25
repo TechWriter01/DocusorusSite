@@ -1,0 +1,52 @@
+---
+slug: ai-safety-basics
+title: "AI Safety Basics: What Every Builder and Writer Should Know"
+date: 2026-12-25
+authors: [vikas]
+tags: [ai]
+description: A clear, practical introduction to AI safety—covering reliability, alignment, prompt injection, and human oversight.
+---
+
+AI safety is often framed as a distant, sci-fi problem. In practice, it starts with something much closer to home: making sure the AI systems people use today are **reliable, predictable, and safe when they fail**.
+
+{/* truncate */}
+
+## What AI safety actually means
+
+At its core, AI safety is the practice of designing, testing, and governing AI systems so they behave as intended and do not cause unintended harm—whether from a subtle factual error in a help doc or a security flaw in an automated workflow.
+
+It is helpful to think about safety across two horizons:
+
+1. **Near-term safety (reliability and misuse):** preventing hallucinations, data leaks, biased outputs, and prompt-injection attacks in tools people already use.
+2. **Long-term safety (alignment and control):** ensuring increasingly capable models pursue human goals faithfully rather than finding shortcuts that technically satisfy an instruction while breaking its intent.
+
+## Four core concepts to know
+
+### 1. Hallucinations and groundedness
+
+Language models predict plausible text; they do not inherently verify truth. When a model invents a citation, API parameter, or policy rule, that is a hallucination.
+
+- **What helps:** retrieval-augmented generation (RAG) grounded in verified docs, clear source citations, and instructing the model to say *"I don't know"* when evidence is missing.
+
+### 2. Alignment
+
+Alignment means a model's behavior matches what humans actually value and intend—not just what is easiest to optimize. Even simple instructions can go wrong if a system optimizes the wrong metric (for example, sounding confident instead of being accurate).
+
+### 3. Prompt injection and data boundaries
+
+When an AI tool reads untrusted content—like a webpage, email, or user-submitted document—hidden instructions inside that text can trick the model into ignoring its original rules or leaking sensitive context.
+
+- **What helps:** separating system instructions from untrusted data, restricting which tools a model can call automatically, and requiring confirmation before destructive actions.
+
+### 4. Human-in-the-loop oversight
+
+Automation works best when the risk of being wrong is low or easy to reverse. High-stakes actions—publishing customer-facing documentation, changing production configs, or sending external messages—still need a human checkpoint.
+
+## A simple safety checklist before shipping AI features
+
+- **Scope the task:** give the model the minimum tools and data it needs.
+- **Test failure modes:** try ambiguous, adversarial, and out-of-scope inputs—not just happy paths.
+- **Show uncertainty:** design the UI so users can verify sources rather than blindly trusting a single answer.
+- **Keep a fallback:** make it easy for a person to review, undo, or take over.
+
+Good AI safety is not about slowing innovation down. It is about building systems that earn trust because their limits are clear and their failures are manageable.
