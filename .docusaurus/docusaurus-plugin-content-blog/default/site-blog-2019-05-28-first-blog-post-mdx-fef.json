@@ -1,0 +1,46 @@
+{
+  "permalink": "/DocusorusSite/blog/write-for-the-question",
+  "source": "@site/blog/2019-05-28-first-blog-post.mdx",
+  "title": "Write documentation for the question, not the feature",
+  "description": "A reader-first way to structure technical documentation around the task someone needs to complete.",
+  "date": "2026-12-18T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Technical writing",
+      "permalink": "/DocusorusSite/blog/tags/technical-writing",
+      "description": "Notes on technical writing and developer documentation."
+    }
+  ],
+  "readingTime": 1.18,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Vikas",
+      "title": "Technical Writer & AI Practitioner",
+      "key": "vikas",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "write-for-the-question",
+    "title": "Write documentation for the question, not the feature",
+    "date": "2026-12-18T00:00:00.000Z",
+    "authors": [
+      "vikas"
+    ],
+    "tags": [
+      "technical-writing"
+    ],
+    "description": "A reader-first way to structure technical documentation around the task someone needs to complete."
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "AI Safety Basics: What Every Builder and Writer Should Know",
+    "permalink": "/DocusorusSite/blog/ai-safety-basics"
+  },
+  "nextItem": {
+    "title": "AI can draft. Your judgment still does the work.",
+    "permalink": "/DocusorusSite/blog/working-with-ai-writing-tools"
+  }
+}

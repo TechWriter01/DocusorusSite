@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([["609"],{8208(e,s,a){a.r(s),a.d(s,{default:()=>r});var c=a(4848);a(6540);var i=a(1085);function r(){return(0,c.jsxs)(i.A,{children:[(0,c.jsx)("h1",{children:"My React page"}),(0,c.jsx)("p",{children:"This is a React page"})]})}}}]);

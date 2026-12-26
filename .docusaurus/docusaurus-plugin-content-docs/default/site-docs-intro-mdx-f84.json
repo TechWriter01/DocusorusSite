@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Documentation Samples",
+  "description": "Selected technical writing and documentation samples by Vikas.",
+  "source": "@site/docs/intro.mdx",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/DocusorusSite/docs/",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "id": "intro",
+    "title": "Documentation Samples",
+    "sidebar_label": "Overview",
+    "sidebar_position": 1,
+    "slug": "/",
+    "description": "Selected technical writing and documentation samples by Vikas."
+  },
+  "sidebar": "samplesSidebar"
+}

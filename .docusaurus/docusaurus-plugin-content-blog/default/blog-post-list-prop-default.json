@@ -1,0 +1,23 @@
+{
+  "title": "Recent posts",
+  "items": [
+    {
+      "title": "AI Safety Basics: What Every Builder and Writer Should Know",
+      "permalink": "/DocusorusSite/blog/ai-safety-basics",
+      "unlisted": false,
+      "date": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "title": "Write documentation for the question, not the feature",
+      "permalink": "/DocusorusSite/blog/write-for-the-question",
+      "unlisted": false,
+      "date": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "AI can draft. Your judgment still does the work.",
+      "permalink": "/DocusorusSite/blog/working-with-ai-writing-tools",
+      "unlisted": false,
+      "date": "2026-12-18T00:00:00.000Z"
+    }
+  ]
+}

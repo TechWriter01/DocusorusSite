@@ -1,0 +1,33 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/DocusorusSite/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/DocusorusSite/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/DocusorusSite/docs/",
+              "sidebar": "samplesSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "samplesSidebar": {
+              "link": {
+                "path": "/DocusorusSite/docs/",
+                "label": "Overview"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

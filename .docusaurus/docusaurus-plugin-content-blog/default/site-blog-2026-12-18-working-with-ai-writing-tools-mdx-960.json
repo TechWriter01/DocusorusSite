@@ -1,0 +1,42 @@
+{
+  "permalink": "/DocusorusSite/blog/working-with-ai-writing-tools",
+  "source": "@site/blog/2026-12-18-working-with-ai-writing-tools.mdx",
+  "title": "AI can draft. Your judgment still does the work.",
+  "description": "A practical way to use AI in a writing workflow without handing over accuracy, context, or accountability.",
+  "date": "2026-12-18T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Artificial intelligence",
+      "permalink": "/DocusorusSite/blog/tags/ai",
+      "description": "Notes on AI tools, practice, and impact."
+    }
+  ],
+  "readingTime": 1.02,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Vikas",
+      "title": "Technical Writer & AI Practitioner",
+      "key": "vikas",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "working-with-ai-writing-tools",
+    "title": "AI can draft. Your judgment still does the work.",
+    "date": "2026-12-18T00:00:00.000Z",
+    "authors": [
+      "vikas"
+    ],
+    "tags": [
+      "ai"
+    ],
+    "description": "A practical way to use AI in a writing workflow without handing over accuracy, context, or accountability."
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Write documentation for the question, not the feature",
+    "permalink": "/DocusorusSite/blog/write-for-the-question"
+  }
+}
