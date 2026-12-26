@@ -1,0 +1,41 @@
+{
+  "permalink": "/DocusorusSite/blog/my-blog",
+  "source": "@site/blog/my-blog.md",
+  "title": "How to become an expert in technical writing",
+  "description": "How to become an expert in technical writing",
+  "date": "2026-12-18T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Technical writing",
+      "permalink": "/DocusorusSite/blog/tags/technical-writing",
+      "description": "Notes on technical writing and developer documentation."
+    }
+  ],
+  "readingTime": 0.04,
+  "hasTruncateMarker": false,
+  "authors": [
+    {
+      "name": "Vikas",
+      "title": "Technical Writer & AI Practitioner",
+      "key": "vikas",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "title": "How to become an expert in technical writing",
+    "date": "2026-12-18T00:00:00.000Z",
+    "authors": [
+      "vikas"
+    ],
+    "tags": [
+      "technical-writing"
+    ],
+    "draft": true
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "AI can draft. Your judgment still does the work.",
+    "permalink": "/DocusorusSite/blog/working-with-ai-writing-tools"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "permalink": "/DocusorusSite/blog/ai-safety-basics",
+  "source": "@site/blog/2026-12-25-ai-safety-basics.mdx",
+  "title": "AI Safety Basics: What Every Builder and Writer Should Know",
+  "description": "A clear, practical introduction to AI safety—covering reliability, alignment, prompt injection, and human oversight.",
+  "date": "2026-12-25T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Artificial intelligence",
+      "permalink": "/DocusorusSite/blog/tags/ai",
+      "description": "Notes on AI tools, practice, and impact."
+    }
+  ],
+  "readingTime": 2.23,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Vikas",
+      "title": "Technical Writer & AI Practitioner",
+      "key": "vikas",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "ai-safety-basics",
+    "title": "AI Safety Basics: What Every Builder and Writer Should Know",
+    "date": "2026-12-25T00:00:00.000Z",
+    "authors": [
+      "vikas"
+    ],
+    "tags": [
+      "ai"
+    ],
+    "description": "A clear, practical introduction to AI safety—covering reliability, alignment, prompt injection, and human oversight."
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "Write documentation for the question, not the feature",
+    "permalink": "/DocusorusSite/blog/write-for-the-question"
+  }
+}
